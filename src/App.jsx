@@ -1,13 +1,18 @@
-import appRouters from './routers/AppRouters';
-import {BrowserRouter} from 'react-router-dom';
+import { BrowserRouter } from 'react-router-dom';
+import AppRouters from './routes/AppRouters';
+import Sidebar from './components/Sidebar';
 
 function App() {
-  
   return (
     <BrowserRouter>
-      <AppRouters />
+      <div className="min-h-screen flex">
+        <Sidebar />
+        <div className="flex-1 bg-slate-50">
+          <AppRouters />
+        </div>
+      </div>
     </BrowserRouter>
   );
 }
 
-export default App
+export default App;

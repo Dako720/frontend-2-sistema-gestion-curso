@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <footer className="mt-6 text-sm text-slate-500">
+    <footer className="footer text-2xl text-center text-gray-500 py-4">
       © 2026 Sistema de Gestión de Cursos
     </footer>
   );
